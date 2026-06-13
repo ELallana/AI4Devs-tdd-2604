@@ -7,7 +7,7 @@ const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
 const validateName = (name: string) => {
     if (!name || name.length < 2 || name.length > 100 || !NAME_REGEX.test(name)) {
-        throw new Error('Invalid name');
+        throw new Error('Invalid name: ' + name + '' );
     }
 };
 
